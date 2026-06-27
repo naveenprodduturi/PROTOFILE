@@ -1,0 +1,267 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naveen Prodduturi | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f172a, #1e3a8a, #2563eb);
+            background-size: 400% 400%;
+            animation: bg 12s ease infinite;
+            color: white;
+        }
+
+        @keyframes bg {
+            0% {
+                background-position: 0 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0 50%;
+            }
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            background: rgba(0, 0, 0, .5);
+            backdrop-filter: blur(10px);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 100px 10%;
+        }
+
+        .hero h1 {
+            font-size: 64px;
+        }
+
+        .hero h2 {
+            color: #38bdf8;
+            height: 40px;
+            margin: 15px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            margin: 8px;
+            background: #38bdf8;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+        }
+
+        .btn:hover {
+            background: #0ea5e9;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 30px;
+            background: rgba(255, 255, 255, .12);
+            backdrop-filter: blur(12px);
+            border-radius: 16px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #38bdf8;
+            margin-bottom: 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, .1);
+            padding: 18px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0, 0, 0, .5);
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">Portfolio</div>
+
+        <div>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <div>
+            <h1>Naveen Prodduturi</h1>
+
+            <h2 id="typing"></h2>
+
+            <p>
+                Motivated B.Tech student skilled in C, Java, HTML, CSS,
+                MySQL, Data Structures and OOP.
+            </p>
+
+            <br>
+
+            <a class="btn"
+                href="abd90367-b945-4a7f-8d74-4cadf2f8f71a.pdf"
+                download>
+                Download Resume
+            </a>
+
+            <a class="btn"
+                href="mailto:naveenprodduturi2@gmail.com?subject=Hiring Inquiry">
+                Hire Me
+            </a>
+        </div>
+    </div>
+
+    <section id="about">
+        <h2>About</h2>
+
+        <p>
+            I am pursuing B.Tech (CSE/AIML) at Vignan Foundation for
+            Science, Technology and Research. Passionate about software
+            development and problem solving.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+
+        <div class="grid">
+            <div class="card">C</div>
+            <div class="card">Java</div>
+            <div class="card">HTML & CSS</div>
+            <div class="card">MySQL</div>
+            <div class="card">DBMS</div>
+            <div class="card">Data Structures</div>
+            <div class="card">OOP</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="card">
+            <b>Student Management System</b><br>
+            Java OOP project.
+        </div>
+
+        <br>
+
+        <div class="card">
+            <b>DS Practice Programs</b><br>
+            Arrays, Stack, Queue and Linked Lists in C.
+        </div>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+
+        <p>
+            B.Tech (CSE/AIML) - CGPA 7.10<br>
+            Intermediate - 950 Marks<br>
+            SSC - 464 Marks
+        </p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+
+        <p>
+            Email: naveenprodduturi2@gmail.com<br>
+            Phone: +91 8179889389
+        </p>
+    </section>
+
+    <a class="btn"
+    href="mailto:naveenprodduturi2@gmail.com?subject=Hiring Inquiry">
+    Hire Me
+</a>
+
+<a class="btn"
+    href="https://github.com/naveenprodduturi"
+    target="_blank">
+    GitHub
+</a>
+
+<a class="btn"
+    href="https://www.linkedin.com/in/prodduturi-naveen-588177412/"
+    target="_blank">
+    LinkedIn
+</a>
+
+    <footer>
+        © 2026 Naveen Prodduturi
+    </footer>
+
+    <script>
+        const t = "Software Developer | Java Developer | Problem Solver";
+        let i = 0;
+
+        (function f() {
+            if (i < t.length) {
+                typing.textContent += t[i++];
+                setTimeout(f, 80);
+            }
+        })();
+    </script>
+
+</body>
+
+</html>
+```
